@@ -1,3 +1,6 @@
+// MIT License
+// Copyright 2026 CleverElsie
+
 #ifndef ELSIE_CONVOLUTION
 #define ELSIE_CONVOLUTION
 #include <chrono>
